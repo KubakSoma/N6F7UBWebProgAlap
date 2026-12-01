@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="hu">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="Content-Type" content="text/html">
+        <title>jQuery feladatok</title>
+
+        <script src="jquery-4.1.0.js"></script>
+
+        <script>
+            $(document).ready(function(){
+
+                $("#gomb1").click(function(){
+                    $("p").fadeOut(5000);
+                });
+
+                $("#gomb2").click(function(){
+                    $("p").fadeIn(5000);
+                });
+
+                $("#gomb3").click(function(){
+                    $("p").fadeToggle(2000);
+                });
+
+                $("#gomb4").click(function(){
+                    $("form").fadeTo(2000, 0.1);
+                });
+
+                $("#gomb5").click(function(){
+                    $("form").fadeTo(2000, 0.5);
+                });
+
+                $("#gomb6").click(function(){
+                    $("form").fadeTo(2000, 0.8);
+                });
+
+                $("#gomb7").click(function(){
+                    $("form").slideUp(3000);
+                });
+
+                $("#gomb8").click(function(){
+                    $("form").slideDown(3000);
+                });
+
+                $("#gomb9").click(function(){
+                    $("form").slideToggle(1000);
+                });
+
+            });
+        </script>
+        
+    </head>
+    <body>
+        <h2>jQuery feladatok</h2>
+
+        <p id="p1" style="font-size:14pt">A jQuery egy JavaScript programozói könyvtár, amelyet John Resig kezdett fejleszteni. <strong>Kattints ide</strong>, és eltűnik</p>
+        <p id="p2">Elterjedtnek tekinthető. Segítségével könnyen leírható egy HTML oldal DOM-ja. <strong>Kattints ide duplán</strong>, és eltűnik</p>
+        <p id="p3">Effekteket és animációt adhatunk HTML elemeinkhez. Számtalan plugint írtak hozzá.</p>
+
+        <button id="gomb1" type="button"><strong>Elrejt</strong></button>
+        &nbsp;&nbsp;&nbsp;
+        <button id="gomb2" type="button"><strong>Megjelenít</strong></button>
+        &nbsp;&nbsp;&nbsp;
+        <button id="gomb3" type="button"><strong>Ki/Bekapcsol</strong></button>
+
+        <br><br>
+
+        <from style="padding:20px; width:300px; background: #afcff5">
+
+            <font style="font-size: 16pt;"><b>Űrlap</b></font>
+            <br><br>
+
+            <b>Név:</b> <input id="nev" name="nev"><br><br>
+            <b>E-mail:</b> <input id="email" name="email"><br><br>
+            <b>Jelszó:</b> <input id="jelszo"; name="jelszo"><br><br><br>
+
+            <input id="gomb" type="button" value="Jelentkezés">
+        </from>
+
+        <br><br>
+        THE weboldal:
+        <a href="https://unithe.hu/">Tokaj Hegyalja Egyetem</a>
+    </body>
+</html>
